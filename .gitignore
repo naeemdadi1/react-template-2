@@ -4,7 +4,6 @@ build
 node_modules
 stats.json
 coverage/
-.vscode/
 switcher_backup.env
 yarn-error.log
 storybook-static
@@ -17,3 +16,4 @@ npm-debug.log
 /test-results/
 /playwright-report/
 /playwright/.cache/
+config.bat
